@@ -1,75 +1,34 @@
-<div align="center">
+# Hi, I'm Yong-W-learner
 
-# Hi, I'm Yong-W-learner 👋
+![Yong-W-learner. From connected devices to useful applications. Edge devices, cloud systems, AI agents.](assets/profile-banner.png)
 
-**AIoT / Full-Stack Developer | Building practical systems from edge to cloud**
+**AIoT · Full-stack engineering · AI agents**
 
-*把想法做成能跑的系统：端侧感知 · 云端服务 · AI 应用落地*
+我喜欢把想法做成可以运行的系统，从端侧采集、云端服务到 Web 可视化与 AI 应用。<br>
+I build practical systems from device-side data collection through backend services, dashboards, and AI workflows.
 
-</div>
+## Now building
 
-<!-- profile-readme-refresh -->
+### [DeltaReel](https://github.com/Yong-W-learner/deltareel) · CLI release demos
 
----
+把两次命令输出做成可回查、可分享的版本对照。当前评测版可以离线试用。<br>
+Compare two CLI runs, inspect the original output, and export a shareable demo.
 
-### About Me
+[查看项目](https://github.com/Yong-W-learner/deltareel) · [查看样片](https://github.com/Yong-W-learner/deltareel/blob/main/review/sample-deltareel.mp4)
 
-- 🔭 Focus: **AI Agent / IoT / Full-Stack Engineering**
-- 🛠️ I like building end-to-end projects — from device-side data collection to backend services and web dashboards
-- 🌱 Currently sharpening: agent workflows, backend engineering, and system design
-- 🤝 Open to: open-source collaboration / technical exchange
+## Selected projects
 
-### Featured Projects
+| 项目 · Project | 做了什么 · What it does |
+|---|---|
+| [smart-smoke-iot](https://github.com/Yong-W-learner/smart-smoke-iot) | 端云烟感监测，从设备接入到 Web 可视化 / Edge-to-cloud smoke monitoring. Vue, Spring Boot, MySQL, IoTDA, BearPi. |
+| [gesture-particle-field](https://github.com/Yong-W-learner/gesture-particle-field) | 用手势控制浏览器中的粒子场 / Gesture-driven particles in the browser. JavaScript, Canvas. |
+| [ClaimAgent-ICT2026](https://github.com/Yong-W-learner/ClaimAgent-ICT2026) | 面向 ICT 竞赛场景探索 Agent 工作流 / Agent workflow exploration for an ICT competition. Python. |
+| [DJI-Dual-UAV](https://github.com/Yong-W-learner/DJI-Dual-UAV) | 基于 DJI Matrice RTK 350 的双机协同控制探索 / Dual-UAV control exploration. C, embedded systems. |
 
-| Project | What it does | Stack |
-|---|---|---|
-| [smart-smoke-iot](https://github.com/Yong-W-learner/smart-smoke-iot) | Edge-cloud smart smoke monitoring system with device access, IoT platform integration, and web visualization | Vue / Spring Boot / MySQL / IoTDA / BearPi |
-| [gesture-particle-field](https://github.com/Yong-W-learner/gesture-particle-field) | Interactive gesture-driven particle visual experiment in the browser | JavaScript / Canvas / Web Interaction |
-| [ClaimAgent-ICT2026](https://github.com/Yong-W-learner/ClaimAgent-ICT2026) | Agent-oriented solution exploration for an ICT competition scenario | Python / Agent Workflow |
-| [DJI-Dual-UAV](https://github.com/Yong-W-learner/DJI-Dual-UAV) | Dual-UAV collaborative control exploration based on DJI Matrice RTK 350 | C / Embedded / UAV Control |
+## Tools and interests
 
-> More projects are being organized and shipped — building in public.
+**Languages** Python · Java · C/C++ · JavaScript<br>
+**Web and backend** Vue · Spring Boot · MySQL<br>
+**Systems** Git · Linux · Docker · IoT · Agent workflows
 
-### Tech Stack
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-**Web / Backend**
-
-![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vue.js&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-**Tools & Interests**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![IoT](https://img.shields.io/badge/IoT-Edge--Cloud-0A66C2?style=flat-square)
-
-### GitHub Stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Yong-W-learner&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yong-W-learner&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Top languages" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Yong-W-learner&theme=transparent&hide_border=true" alt="GitHub streak" />
-</div>
-
-### Let's Connect
-
-- GitHub: [@Yong-W-learner](https://github.com/Yong-W-learner)
-- Open to collaboration on AIoT, agent applications, and practical developer tools.
-
----
-<div align="center">
-  <sub>Building, learning, and shipping one project at a time.</sub>
-</div>
+欢迎一起做 AIoT、Agent 应用和实用的开发者工具。讨论具体项目时，可以从对应仓库的 Issues 或 Pull Requests 开始。
